@@ -1,0 +1,261 @@
+$date
+	Fri Aug 29 18:55:24 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module traffic_light_tb $end
+$var wire 1 ! NS_Y $end
+$var wire 1 " NS_R $end
+$var wire 1 # NS_G $end
+$var wire 1 $ EW_Y $end
+$var wire 1 % EW_R $end
+$var wire 1 & EW_G $end
+$var reg 1 ' clk $end
+$var reg 1 ( emergency $end
+$var reg 1 ) reset $end
+$scope module uut $end
+$var wire 1 ' clk $end
+$var wire 1 ( emergency $end
+$var wire 1 ) reset $end
+$var parameter 3 * S_EW_G $end
+$var parameter 3 + S_EW_Y $end
+$var parameter 3 , S_NS_G $end
+$var parameter 3 - S_NS_Y $end
+$var reg 1 & EW_G $end
+$var reg 1 % EW_R $end
+$var reg 1 $ EW_Y $end
+$var reg 1 # NS_G $end
+$var reg 1 " NS_R $end
+$var reg 1 ! NS_Y $end
+$var reg 3 . next_state [2:0] $end
+$var reg 3 / state [2:0] $end
+$var reg 4 0 timer [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1 -
+b0 ,
+b11 +
+b10 *
+$end
+#0
+$dumpvars
+b0 0
+b0 /
+b0 .
+1)
+0(
+0'
+0&
+1%
+0$
+1#
+0"
+0!
+$end
+#5000
+1'
+#10000
+0'
+#15000
+1'
+#20000
+0'
+0)
+#25000
+b1 0
+1'
+#30000
+0'
+#35000
+b10 0
+1'
+#40000
+0'
+#45000
+b11 0
+1'
+#50000
+0'
+#55000
+b100 0
+1'
+#60000
+0'
+#65000
+b101 0
+1'
+#70000
+0'
+#75000
+b110 0
+1'
+#80000
+0'
+#85000
+b111 0
+1'
+#90000
+0'
+#95000
+b1000 0
+1'
+#100000
+0'
+#105000
+b1 .
+b1001 0
+1'
+#110000
+0'
+#115000
+1!
+1%
+0#
+b0 0
+b1 /
+1'
+#120000
+0'
+1(
+#125000
+1#
+1%
+0!
+b0 .
+b0 /
+1'
+#130000
+0'
+#135000
+1'
+#140000
+0'
+#145000
+1'
+#150000
+0'
+#155000
+1'
+#160000
+0'
+#165000
+1'
+#170000
+0'
+0(
+#175000
+b1 0
+1'
+#180000
+0'
+#185000
+b10 0
+1'
+#190000
+0'
+#195000
+b11 0
+1'
+#200000
+0'
+#205000
+b100 0
+1'
+#210000
+0'
+#215000
+b101 0
+1'
+#220000
+0'
+#225000
+b110 0
+1'
+#230000
+0'
+#235000
+b111 0
+1'
+#240000
+0'
+#245000
+b1000 0
+1'
+#250000
+0'
+#255000
+b1 .
+b1001 0
+1'
+#260000
+0'
+#265000
+1!
+1%
+0#
+b0 0
+b1 /
+1'
+#270000
+0'
+#275000
+b1 0
+1'
+#280000
+0'
+#285000
+b10 0
+1'
+#290000
+0'
+#295000
+b11 0
+1'
+#300000
+0'
+#305000
+b100 0
+1'
+#310000
+0'
+#315000
+b101 0
+1'
+#320000
+0'
+#325000
+b110 0
+1'
+#330000
+0'
+#335000
+b111 0
+1'
+#340000
+0'
+#345000
+b1000 0
+1'
+#350000
+0'
+#355000
+b10 .
+b1001 0
+1'
+#360000
+0'
+#365000
+1"
+1&
+0%
+0!
+b0 0
+b10 /
+1'
